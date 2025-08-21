@@ -1,1 +1,0 @@
-# cikma-teklifi2
